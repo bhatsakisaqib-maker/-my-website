@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Website</title>
+<style>
+body {
+  background: linear-gradient(135deg, #080808, #14213d);
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding: 40px 15px;
+}
+
+h1 {
+  color: cyan;
+  font-size: 36px;
+}
+
+h2 {
+  color: #00e5ff;
+}
+
+img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid cyan;
+  box-shadow: 0 0 20px cyan;
+}
+
+a, button {
+  display: inline-block;
+  background: cyan;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  border: none;
+  margin: 10px;
+  font-weight: bold;
+}
+button, a {
+  transition: 0.3s;
+}
+
+button:hover, a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px cyan;
+}
+
+h1 {
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px cyan; }
+  to { text-shadow: 0 0 20px cyan; }
+}
+</style>
+</head>
+<body>
+<h1>Welcome!</h1>
+<p>My first website</p>
+<h2>My name is Sakib</h2>
+<br><br>
+<a href="https://www.instagram.com/bt_sakiib/">My Instagram</a>
+<br><br>
+<button onclick="alert('Hello! Welcome to my website')">
+
+Click Me
+
+</button>
+<img src="myphoto.jpg" width="200">
+<p>Learning HTML, CSS, JavaScript</p>
+<p>Ethical Hacking Beginner</p>
+
